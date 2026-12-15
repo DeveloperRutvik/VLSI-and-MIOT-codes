@@ -112,7 +112,7 @@ begin
                 when s14 =>
                     state <= s15;
                     EN <= '1';
-                    data <= "10110000"; -- -
+                    data <= "00101101"; -- -
 
                 when s15 =>
                     state <= s16;
